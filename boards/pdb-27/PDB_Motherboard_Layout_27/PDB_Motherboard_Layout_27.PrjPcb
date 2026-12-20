@@ -336,7 +336,11 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=NLGYREYY
+
+[GeneratedDocument1]
+DocumentPath=Project Outputs for PDB_Motherboard_Layout_27\Design Rule Check - testPCB.html
+DItemRevisionGUID=
 
 [Configuration1]
 Name=Sources

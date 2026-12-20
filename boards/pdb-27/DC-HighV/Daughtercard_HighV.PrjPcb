@@ -155,6 +155,10 @@ DocumentUniqueId=DJEOHKIL
 DocumentPath=Project Outputs for 12V_TEST\Design Rule Check - 12V_Buck.html
 DItemRevisionGUID=
 
+[GeneratedDocument2]
+DocumentPath=Project Outputs for Daughtercard_HighV\Design Rule Check - Daughtercard_HighV.html
+DItemRevisionGUID=
+
 [Configuration1]
 Name=Sources
 ParameterCount=0
